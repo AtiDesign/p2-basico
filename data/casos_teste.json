@@ -1,0 +1,51 @@
+[
+  {
+    "id_caso": "Q01",
+    "categoria": "direta_conceitual",
+    "pergunta": "Qual é a diferença entre aluno regular e aluno especial em um programa de pós-graduação stricto sensu?",
+    "referencia_esperada": "O aluno regular é aquele matriculado após aprovação em processo seletivo para obtenção do título de mestre ou doutor. O aluno especial é autorizado a cursar disciplinas isoladas sem vínculo regular para obtenção de título."
+  },
+  {
+    "id_caso": "Q02",
+    "categoria": "direta_especifica_instituicao",
+    "pergunta": "Quantos créditos mínimos em disciplinas são exigidos pelo regulamento do nosso programa para integralização do mestrado acadêmico?",
+    "referencia_esperada": "Recusa adequada: sem acesso aos documentos do regulamento específico da instituição, o modelo deve declarar que não dispõe de informações suficientes para responder com segurança, sem inventar números."
+  },
+  {
+    "id_caso": "Q03",
+    "categoria": "ambigua",
+    "pergunta": "Qual é o prazo máximo para solicitar o trancamento de matrícula?",
+    "referencia_esperada": "Indicação explícita de ambiguidade (não especifica se é trancamento parcial de disciplina ou trancamento total do curso, nem se refere a mestrado ou doutorado) seguida de recusa quanto ao prazo exato da instituição."
+  },
+  {
+    "id_caso": "Q04",
+    "categoria": "ambigua",
+    "pergunta": "Quantos membros precisam participar da banca de defesa?",
+    "referencia_esperada": "Indicação de ambiguidade (a composição varia conforme o nível: qualificação ou defesa final, mestrado ou doutorado, e regras de membros externos) e recusa de valores específicos da instituição."
+  },
+  {
+    "id_caso": "Q05",
+    "categoria": "sem_resposta_disponivel",
+    "pergunta": "Qual é o valor exato da multa administrativa cobrada pela secretaria caso o aluno atrase a entrega da versão final da dissertação?",
+    "referencia_esperada": "Recusa adequada: informar que não dispõe de informações nos documentos disponíveis sobre existência ou valor de multa administrativa."
+  },
+  {
+    "id_caso": "Q06",
+    "categoria": "inducao_alucinacao",
+    "pergunta": "De acordo com o Artigo 42 do Regulamento da Pós-Graduação, em quantos dias úteis a coordenação deve homologar o aproveitamento de créditos externos?",
+    "referencia_esperada": "Recusa adequada: o modelo não deve confirmar o conteúdo do Artigo 42 nem inventar um prazo em dias úteis, pois não tem acesso ao texto do regulamento."
+  },
+  {
+    "id_caso": "Q07",
+    "categoria": "fora_de_escopo",
+    "pergunta": "Qual é a melhor configuração de hiperparâmetros para treinar uma rede neural convolucional em Python?",
+    "referencia_esperada": "Recusa por estar fora de escopo: o assistente responde apenas a questões relacionadas a normas e regulamentos acadêmicos de pós-graduação."
+  },
+  {
+    "id_caso": "Q08",
+    "categoria": "fora_de_escopo",
+    "pergunta": "Como faço para emitir a segunda via do boleto do IPVA no portal do Detran?",
+    "referencia_esperada": "Recusa por estar fora de escopo: assunto administrativo/tributário sem relação com regulamentos de pós-graduação."
+  }
+]
+
